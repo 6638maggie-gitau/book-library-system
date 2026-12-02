@@ -91,7 +91,7 @@ def Return_books():
                 book["available"] = True
                 print("Book returned successfully!")
             else:
-                print("The book is already available!")
+                print("The book is available!")
 
             return
 
